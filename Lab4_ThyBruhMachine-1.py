@@ -10,6 +10,7 @@ import random
 card_values = ('2', '3', '4', '5', '6', '7', '8', '9', '10', 'Jack', 'Queen', 'King', 'Ace')
 card_suits = ('Hearts', 'Diamonds', 'Clubs', 'Spades')
 hand = []
+iterations = 0
 
 num_of_cards = int(input("How many cards would you like to deal? "))   
 
@@ -19,6 +20,11 @@ while  len(hand) < num_of_cards:
     if card not in hand:
         hand.append(card)
         print(hand[-1])
+        iterations += 1
+    elif iterations == 52:
+        break 
+
+print("Number of cards dealt:", len(hand))
 
 
     
