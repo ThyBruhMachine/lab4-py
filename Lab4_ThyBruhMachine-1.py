@@ -12,7 +12,7 @@ card_suits = ('Hearts', 'Diamonds', 'Clubs', 'Spades')
 hand = []
 iterations = 0
 
-num_of_cards = int(input("How many cards would you like to deal? "))   
+num_of_cards = int(input("How many cards would you like to deal (of a standard deck of 52 cards)? "))   
 
 while  len(hand) < num_of_cards:
     card = random.choice(card_values) + random.choice(card_suits)
