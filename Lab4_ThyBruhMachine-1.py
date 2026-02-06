@@ -7,16 +7,21 @@ Will ask the user how many cards to deal and then display that many random cards
 
 import random
 
-card_values = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'Jack', 'Queen', 'King', 'Ace']
-card_suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']
+card_values = ('2', '3', '4', '5', '6', '7', '8', '9', '10', 'Jack', 'Queen', 'King', 'Ace')
+card_suits = ('Hearts', 'Diamonds', 'Clubs', 'Spades')
 hand = []
 
 num_of_cards = int(input("How many cards would you like to deal? "))   
 
-for number in range(num_of_cards):
-    hand.append(random.choice(card_values) + random.choice(card_suits))
+while  len(hand) < num_of_cards:
+    card = random.choice(card_values) + random.choice(card_suits)
 
-    print(hand[number])
+    if card not in hand:
+        hand.append(card)
+        print(hand[-1])
+
+
+    
     
 
 
